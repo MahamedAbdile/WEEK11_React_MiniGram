@@ -1,42 +1,88 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+/* Center column like the sample */
+.post-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  padding: 24px 12px;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+/* Card */
+.post-card {
+  width: 420px;
+  max-width: 92vw;
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  overflow: hidden;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Header */
+.post-card__header {
+  padding: 10px 12px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.post-card__user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
-.card {
-  padding: 2em;
+.post-card__avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: 12px;
+  background: #e11d48; /* close to sample pink/red */
 }
 
-.read-the-docs {
-  color: #888;
+.post-card__username {
+  font-weight: 700;
+  font-size: 13px;
+  color: #111;
+}
+
+/* Image */
+.post-card__image-wrap {
+  width: 100%;
+  background: #f4f4f4;
+}
+
+.post-card__image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Actions */
+.post-card__actions {
+  padding: 10px 12px 4px;
+}
+
+.post-card__like-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Likes + caption */
+.post-card__likes {
+  padding: 0 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #111;
+}
+
+.post-card__caption {
+  padding: 8px 12px 14px;
+  font-size: 13px;
+  color: #111;
+  line-height: 1.3;
 }
